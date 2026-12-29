@@ -1095,7 +1095,7 @@
 			<fileType>JUNCTION_TEMPLATES_FILE</fileType>
 		</Item>
 		<Item>
-			<filename>common:/data/levels/gta5/junctions.pso</filename>
+			<filename>resources:/helnius-map-data/data/helnius_apartments_junctions.pso</filename>
 			<fileType>JUNCTION_TEMPLATES_PSO_FILE</fileType>
 		</Item>
 		<Item>
@@ -1115,11 +1115,11 @@
 			<fileType>STREET_VEHICLE_ASSOCIATION_FILE</fileType>
 		</Item>
 		<Item>
-			<filename>common:/data/levels/gta5/distantlights.dat</filename>
+			<filename>resources:/helnius-map-data/data/distantlights.dat</filename>
 			<fileType>DISTANT_LIGHTS_FILE</fileType>
 		</Item>
 		<Item>
-			<filename>common:/data/levels/gta5/distantlights_hd.dat</filename>
+			<filename>resources:/helnius-map-data/data/distantlights_hd.dat</filename>
 			<fileType>DISTANT_LIGHTS_HD_FILE</fileType>
 		</Item>
 		<Item>

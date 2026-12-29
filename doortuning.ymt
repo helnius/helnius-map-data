@@ -1499,5 +1499,23 @@
       <TuningName>SlidingHorizontalExtendedRange</TuningName>
     </Item>
     <!-- helnius 247 end -->
+    <!-- helnius apartments start -->
+    <Item>
+      <ModelName>int_helnius_lp_apart_door1</ModelName>
+      <TuningName>DefaultStandardLatchShut</TuningName>
+    </Item>
+    <Item>
+      <ModelName>int_helnius_lp_apart_door2</ModelName>
+      <TuningName>DefaultStandardLatchShut</TuningName>
+    </Item>
+    <Item>
+      <ModelName>int_helnius_lp_apart_lobby_door_l</ModelName>
+      <TuningName>DefaultStandardLatchShut</TuningName>
+    </Item>
+    <Item>
+      <ModelName>int_helnius_lp_apart_lobby_door_r</ModelName>
+      <TuningName>DefaultStandardLatchShut</TuningName>
+    </Item>
+    <!-- helnius apartments end -->
   </ModelToTuneMapping>
 </CDoorTuningFile>
